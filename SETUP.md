@@ -1,0 +1,1 @@
+/* Source file from the uploaded ShopNova project. */
